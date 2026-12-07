@@ -160,6 +160,11 @@ hash = "e9729222b509d513cd3270b8c59a5f257432647f06651b4d94825e1738a845a3"
 metafile = true
 
 [[files]]
+file = "mods/veil.pw.toml"
+hash = "475a240821a858455d59d6e703a209a18bc24d692b4a2716dc42b46c558ffc83"
+metafile = true
+
+[[files]]
 file = "mods/yacl.pw.toml"
 hash = "539f362e9e192cf3b2813e0dfdfc51a5e6814129c6e82a9733842529beea6242"
 metafile = true
